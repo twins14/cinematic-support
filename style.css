@@ -1,0 +1,15 @@
+
+*{box-sizing:border-box}html{background:#0d0e10;color:#f6f7fa;font:17px/1.6 system-ui,sans-serif}
+body{margin:0 auto;width:min(760px,90%)}header,footer,nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;font-size:.92rem}header{border-bottom:1px solid #383a3f}
+a{color:#ffd47d;text-underline-offset:4px}a:hover{color:white}a:focus-visible,summary:focus-visible{outline:2px solid #ffd47d;outline-offset:6px}
+nav a,.brand{text-decoration:none}.brand{font-size:1.28rem;font-weight:780;letter-spacing:-.7px;color:white}.brand span{color:#ffce68}
+main{padding:42px 0}main>small{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:#ffce68;font-weight:650}
+h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.05;letter-spacing:-.05em;margin:.4em 0;overflow-wrap:anywhere}
+h2{font-size:1.32rem;line-height:1.25;margin:1.9em 0 .45em}
+p,li{color:#cdd0d9;margin-top:.6em;overflow-wrap:anywhere}strong{color:#fff}
+aside{background:linear-gradient(120deg,#302615,#1a1b1e 74%);border-radius:20px;padding:20px 24px;margin-top:30px}
+aside h2{margin-top:0}aside p:last-child{margin-bottom:0}
+details{border-bottom:1px solid #34363b;padding:16px 0}summary{cursor:pointer;font-weight:640}summary::marker{color:#ffce68}
+footer{border-top:1px solid #383a3f;color:#acaebb;overflow-wrap:anywhere}footer a{max-width:100%}
+@media(max-width:500px){header,footer{gap:7px}main{padding:26px 0}aside{padding:19px}html{font-size:16px}}
